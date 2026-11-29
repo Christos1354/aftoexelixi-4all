@@ -64,13 +64,13 @@ html body #ypografi-csm .yp-c{display:block!important;margin:0!important;font-si
 <div id="app">
   <header>
     <h1>🌱 ΑΥΤΟΕΞΕΛΙΞΗ</h1>
-    <div class="sub" id="sub">Η σημερινή σου μέρα</div>
+    <div class="sub" id="sub">Επέλεξε τη μέρα σου — ή πάτα «Σήμερα»</div>
     <div class="toprow"><button class="pill" onclick="showDay(todayIdx())">📅 Σήμερα</button><button class="pill" onclick="showList()">☰ Όλες οι μέρες</button><select id="lang" class="pill notranslate" aria-label="Language"></select></div>
   </header>
   <main id="main"><div class="wrap" id="view"></div></main>
   <footer>
-    <a href="https://aftognosia-4all.pages.dev/">✦ Αυτογνωσία</a><a href="https://innerlife1111.pages.dev/">✦ Innerlife</a>
-    <div class="sig notranslate">Δημιουργία · Created by <b>Christos S Magides</b> · <a href="#" data-grapse-mou>✏️ Γράψε μου</a></div>
+    <a href="https://aftognosia-4all.pages.dev/">✦ Αυτογνωσία</a><a href="https://innerlife-4all.pages.dev/">✦ Innerlife</a>
+    <div class="sig notranslate">Χρίστος · <a href="#" data-grapse-mou>✏️ Γράψε μου</a></div>
   </footer>
 </div>
 <script>
@@ -444,7 +444,7 @@ const PATH_30 = [
 ];
 
 
-var INNERLIFE='https://innerlife1111.pages.dev/';
+var INNERLIFE='https://innerlife-4all.pages.dev/';
 var LANGS=[['el','Ελληνικά'],['en','English'],['de','Deutsch'],['fr','Français'],['es','Español'],['it','Italiano'],['pt','Português'],['ru','Русский'],['ro','Română'],['pl','Polski'],['nl','Nederlands'],['tr','Türkçe'],['ar','العربية'],['hi','हिन्दी'],['zh','中文'],['ja','日本語']];
 var LANG='el';
 try{LANG=localStorage.getItem('il_lang')||'';}catch(e){}
@@ -519,9 +519,8 @@ function showDay(i){
 function shareDay(){var c=document.querySelector('.card');share(c.querySelector('.big').textContent+' · '+c.querySelector('.ttl').textContent,c.querySelector('.txt').textContent.trim())}
 buildLangSelect();tr(document.querySelector('header'));tr(document.querySelector('footer'));
 var h=/^#day(\d+)$/.exec(location.hash);
-if(h&&+h[1]>=1&&+h[1]<=365)showDay(+h[1]-1);else showDay(todayIdx());
+if(h&&+h[1]>=1&&+h[1]<=365)showDay(+h[1]-1);else showList();
 
 </script>
-<script src="https://cdn.jsdelivr.net/gh/Christos1354/ypografi@main/ypografi.js" defer></script>
 </body>
 </html>
