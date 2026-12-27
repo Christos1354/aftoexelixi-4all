@@ -3,6 +3,7 @@
 <head>
 <!-- Αυτοεξέλιξη — έκδοση 29-11-2026 — Χρίστος -->
 <meta charset="UTF-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'il_lang':'el'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Αυτοεξέλιξη 365 Ημερών — Innerlife</title>
 <meta name="description" content="Αυτοεξέλιξη 365 ημερών: μία μικρή σκέψη και πρακτική για κάθε μέρα του χρόνου — από το Innerlife.">
@@ -449,7 +450,7 @@ var INNERLIFE='https://innerlife-4all.pages.dev/';
 var LANGS=[['el','Ελληνικά'],['en','English'],['de','Deutsch'],['fr','Français'],['es','Español'],['it','Italiano'],['pt','Português'],['ru','Русский'],['ro','Română'],['pl','Polski'],['nl','Nederlands'],['tr','Türkçe'],['ar','العربية'],['hi','हिन्दी'],['zh','中文'],['ja','日本語']];
 var LANG='el';
 try{LANG=localStorage.getItem('il_lang')||'';}catch(e){}
-if(!LANG){var nl=(navigator.language||'el').slice(0,2).toLowerCase();LANG=LANGS.some(function(l){return l[0]===nl})?nl:(nl==='el'?'el':'en');}
+if(!LANG)LANG='el';
 document.documentElement.lang=LANG;
 var TC={};try{TC=JSON.parse(localStorage.getItem('il_tc_'+LANG)||'{}')}catch(e){TC={}}
 function saveTC(){try{var k=Object.keys(TC);if(k.length>4000){var t={};k.slice(-3000).forEach(function(x){t[x]=TC[x]});TC=t}localStorage.setItem('il_tc_'+LANG,JSON.stringify(TC))}catch(e){}}
